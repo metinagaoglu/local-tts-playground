@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Model dosyaları (büyük, tekrar indirilebilir)
+*.onnx
+*.bin
+
+# Generated audio files
+*.wav
+*.mp3
+
+# OS
+.DS_Store

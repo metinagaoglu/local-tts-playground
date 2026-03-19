@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(brew list:*)",
+      "Bash(brew install:*)",
+      "Bash(python3 -m venv venv)",
+      "Bash(source venv/bin/activate)",
+      "Bash(pip install:*)",
+      "WebFetch(domain:github.com)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(python3.13 -m venv venv)",
+      "Bash(curl -L -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx)",
+      "Bash(curl -L -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin)",
+      "Bash(python demo.py)",
+      "Bash(python demo_tr.py)",
+      "Bash(python3 -c \":*)",
+      "Bash(pip freeze:*)",
+      "Bash(chmod +x /Users/metnagaoglu/Experimental/tts/setup.sh)",
+      "Bash(ls /Users/metnagaoglu/Experimental/tts/*.py /Users/metnagaoglu/Experimental/tts/*.sh /Users/metnagaoglu/Experimental/tts/*.txt)"
+    ]
+  }
+}

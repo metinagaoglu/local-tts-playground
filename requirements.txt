@@ -1,0 +1,8 @@
+# Kokoro-82M (ONNX) - Çoklu dil TTS
+kokoro-onnx>=0.5.0
+soundfile>=0.13.1
+
+# Facebook MMS-TTS - Türkçe TTS
+transformers>=5.0.0
+torch>=2.0.0
+scipy>=1.10.0
